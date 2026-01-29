@@ -48,19 +48,18 @@ web site/
 ├── index.html      # The main Valentine's question page
 ├── yes.html        # The special "You said yes!" page
 ├── README.md       # You're reading it! 📖
-├── your-photo.jpg  # [Add your main photo here]
-├── photo1.jpg      # [Add memory photo 1]
-├── photo2.jpg      # [Add memory photo 2]
-└── photo3.jpg      # [Add memory photo 3]
+├── main-photo.jpg  # Your main couple photo
+├── photo1.jpg      # Gallery photo 1
+└── photo2.jpg      # Gallery photo 2
 ```
 
 ---
 
 ## 🚀 How to Use
 
-1. **Add Your Photos**
-   - Replace `your-photo.jpg` with your main couple photo
-   - Add `photo1.jpg`, `photo2.jpg`, `photo3.jpg` for the gallery
+1. **Photos Are Ready!** 📸
+   - I've already added your photos to the project folder.
+   - `main-photo.jpg`, `photo1.jpg`, and `photo2.jpg` are all set up.
 
 2. **Deploy to GitHub Pages**
    - Push to your GitHub repository
